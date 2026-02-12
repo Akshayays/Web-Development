@@ -1,51 +1,28 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Task 01 — Responsive Landing</title>
-		<link rel="stylesheet" href="../style.css" />
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Stopwatch</title>
+	<link rel="stylesheet" href="style.css" />
 	</head>
-	<body>
-		<header class="site-header">
-			<nav class="navbar" id="mainNav">
-				<div class="brand">Prodigy</div>
-				<button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-					<span class="hamburger"></span>
-				</button>
-				<ul class="nav-links" id="navLinks">
-					<li><a href="#home">Home</a></li>
-					<li><a href="#features">Features</a></li>
-					<li><a href="#about">About</a></li>
-					<li><a href="#contact">Contact</a></li>
-				</ul>
-			</nav>
-		</header>
+<body>
+	<div class="container">
+		<h1>Stopwatch</h1>
+		<div id="display" class="display" aria-live="polite">00:00.00</div>
 
-		<main>
-			<section id="home" class="hero">
-				<div class="hero-inner">
-					<h1>Welcome to Prodigy</h1>
-					<p>Responsive landing page with an interactive navigation menu.</p>
-				</div>
-			</section>
+		<div class="controls">
+			<button id="startPause" class="btn primary" aria-pressed="false">Start</button>
+			<button id="lap" class="btn" title="Record lap (L)">Lap</button>
+			<button id="reset" class="btn danger" title="Reset (R)">Reset</button>
+		</div>
 
-			<section id="features" class="content">
-				<h2>Features</h2>
-				<p>Scroll to see the navigation change color. Hover menu items to see hover styles. Resize to view responsive menu.</p>
-			</section>
+		<section class="laps-section">
+			<h2 class="visually-hidden">Laps</h2>
+			<ul id="laps" class="laps" aria-live="polite"></ul>
+		</section>
+	</div>
 
-			<section id="about" class="content">
-				<h2>About</h2>
-				<p>Simple sample content to demonstrate a fixed navigation visible across pages.</p>
-			</section>
-
-			<section id="contact" class="content">
-				<h2>Contact</h2>
-				<p>Get in touch — this is just placeholder text.</p>
-			</section>
-		</main>
-
-		<script src="../script.js"></script>
-	</body>
+	<script src="script.js"></script>
+</body>
 </html>
